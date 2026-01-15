@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TestApp1/TestApp1.csproj" />
+  <Project Path="TestLibrary/TestLibrary.csproj" />
+</Solution>
